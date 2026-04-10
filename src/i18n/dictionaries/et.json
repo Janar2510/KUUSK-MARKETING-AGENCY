@@ -1,0 +1,370 @@
+{
+  "navigation": {
+    "webdesign": "Veebidisain",
+    "appEngineering": "Arendus",
+    "productPhotography": "Fotograafia",
+    "ugc": "UGC",
+    "marketing": "Turundus",
+    "eventProduction": "Sündmused",
+    "portfolio": "Portfoolio",
+    "about": "Meist",
+    "contact": "Kontakt"
+  },
+  "cta": {
+    "startProject": "ALUSTA PROJEKTI",
+    "contactUs": "KONSULTATSIOON",
+    "viewPortfolio": "VAATA TÖID"
+  },
+  "home": {
+    "hero": {
+      "title": "OLE BRÄND\nMIDA \nMÄLETATAKSE",
+      "lead": "POSITSIOONIST REKLAAMIDENI — LOOME SÜSTEEME MIS KASVATAVAD TEIE MÜÜKI JA KUVANDIT."
+    },
+    "audience": {
+      "title": "KELLEGA ME TÖÖTAME",
+      "items": [
+        {
+          "name": "VÄIKEETTEVÕTTED",
+          "desc": "Vajad kiirelt kliente, aga soovid eristuda."
+        },
+        {
+          "name": "EKSPERDID / INFOÄRID",
+          "desc": "Soovid oma teadmisi müüa professionaalse kuvandiga."
+        },
+        {
+          "name": "STARTUP / UUS BRÄND",
+          "desc": "Oled valmis turule sisenema, aga ei taha eelarvet raisata."
+        }
+      ]
+    },
+    "problems": {
+      "title": "ME LAHENDAME REALISTLIKKE TURUNDUSPROBLEEME",
+      "items": [
+        {
+          "problem": "Sul pole aega turundust ise teha, aga vajad kohe kliente.",
+          "solution": "Ehitame sotsiaalmeedia müügitoru, mis toob sisse uusi kliente pidevalt."
+        },
+        {
+          "problem": "Sa ei saa lubada endale oletusi ja testida erinevaid kampaaniaid nullist.",
+          "solution": "Loome brändistrateegia, mis muudab huvi püsivaks müügiks."
+        },
+        {
+          "problem": "Tead oma väärtust, aga ei oska seda õigesti esitleda.",
+          "solution": "Aitame teid brändi positsioneerimisel algusest validatsioonini."
+        }
+      ]
+    },
+    "cases": {
+      "title": "IGA JUHTUM LAHENDATI STRATEEGIAGA, MITTE OLETUSTEGA",
+      "button": "KÕIK JUHTUMID",
+      "stats": [
+        {
+          "number": "260",
+          "label": "Kvalifitseeritud leadi esimesel kuul"
+        },
+        {
+          "number": "3x",
+          "label": "Madalam kulu"
+        },
+        {
+          "number": "22%",
+          "label": "Konversioon teises etapis"
+        }
+      ]
+    }
+  },
+  "subpages": {
+    "veebidisain": {
+      "hero": {
+        "title": "VEEBI\nDISAIN",
+        "subtitle": "Strateegiline arhitektuur, mis on loodud konversioonideks. Mitte lihtsalt ilupildid."
+      },
+      "process": [
+        {
+          "number": "/01",
+          "title": "STRATEEGIA",
+          "description": "Me ei tee disaini enne kui mõistame teie klienti ja tema ostuteekonda."
+        },
+        {
+          "number": "/02",
+          "title": "ARHITEKTUUR",
+          "description": "Traatrühm ja kasutusmugavus (UX). Paneme paika hierarhia, et suunata külastaja tegevuseni."
+        },
+        {
+          "number": "/03",
+          "title": "VISUAAL",
+          "description": "Premium, brändile kohandatud UI disain. Kineetiline ja brutaalselt otsekohene."
+        }
+      ],
+      "customSections": {
+        "processTitle": "MEIE PROTSESS ON LOODUD TULEMUSTEKS",
+        "galleryTitle": "/ VALITUD TÖÖD",
+        "ctaSlogan": "VALMIS OMA KUVANDIT MUUTMA?",
+        "ctaLink": "ALUSTA SIIT ↗"
+      }
+    },
+    "arendus": {
+      "hero": {
+        "title": "RAKEN\nDUSTE\nARENDUS",
+        "subtitle": "Skaleeritavad, ülikiired ja stabiilsed veebirakendused tänapäevasel tehnoloogial."
+      },
+      "features": [
+        {
+          "title": "MOBIILSEADMETELE OPTIMEERITUD",
+          "subtitle": "Mobile-first lähenemine igale pikslile."
+        },
+        {
+          "title": "MODERNE STACK",
+          "subtitle": "Next.js, Tailwind, React."
+        },
+        {
+          "title": "SEO-TEHNILINE VALMIDUS",
+          "subtitle": "Optimeeritud AI otsingumootoritele (GEO)."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "MODERNE STACK.\nPIIRITU VÕIMEKUS.",
+        "desc": "Me ei ehita lihtsalt koode. Me ehitame süsteeme, mis töötavad teie äri heaks 24/7. Skaleeritavus, turvalisus ja kiirus on meie arenduse alustalad.",
+        "nextGenTitle": "NEXT-GEN PERFORMANCE",
+        "nextGenDesc": "Kasutame maailma tipptehnoloogiaid (Next.js, React, Node), et tagada teie rakenduse edu nii täna kui ka kümne aasta pärast.",
+        "cta": "KONSULTATSIOON ↗"
+      }
+    },
+    "fotograafia": {
+      "hero": {
+        "title": "FOTO\nGRAAFIA",
+        "subtitle": "Visuaalne autoriteet, mis eraldab sind hallist massist. Puhas, terav, kinemaatiline."
+      },
+      "gallery": [
+        {
+          "title": "PORTREED",
+          "subtitle": "Brändi ja meeskonna näod."
+        },
+        {
+          "title": "TOOTED",
+          "subtitle": "Kaubanduslik fookus."
+        },
+        {
+          "title": "ATMOSFÄÄR",
+          "subtitle": "Detailid, mis loovad usalduse."
+        }
+      ],
+      "customSections": {
+        "galleryHeading": "MEIE GALERII",
+        "mainSlogan": "PUHAS.\nTERAV.\nKINEMAATILINE.",
+        "desc": "Me ei pildista lihtsalt objekte. Me püüame kinni emotsiooni ja brändi olemuse, mis müüb ilma sõnadeta."
+      }
+    },
+    "ugc": {
+      "hero": {
+        "title": "UGC\nSISU",
+        "subtitle": "Autentne sotsiaalmeedia sisu, mis toob orgaanilist kastiulatust ja madaldab reklaamikulusid."
+      },
+      "process": [
+        {
+          "number": "/01",
+          "title": "KONTSEPTSIOON",
+          "description": "Skriptid, mis on loodud tähelepanu hoidmiseks (Hook, Body, CTA)."
+        },
+        {
+          "number": "/02",
+          "title": "PRODUKTSIOON",
+          "description": "Sisu filmimine adekvaatsete loojate poolt, kes sobivad sinu sihtgrupi narratiiviga."
+        },
+        {
+          "number": "/03",
+          "title": "MONTAAŽ",
+          "description": "Dünaamiline, kiire ja algoritmidele optimeeritud (TikTok, Reels, Shorts)."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "AUTENTNE SISU.\nROHKEM TÄHELEPANU.\nMADALAM KULU.",
+        "processTitle": "KUIDAS MEIE UGC TÖÖTAB",
+        "agencyLabel": "ME USUME ORGAANILISSE\nKASVU LÄBI\nPÄRIS INIMESTE.",
+        "impactLabel": "/ REAALNE MÕJU",
+        "impactTitle": "LOOME VIDEOT,\nMIS PEATAB\nSKROLLIMISE.",
+        "impactDesc": "Tänapäeva tarbija ei usalda reklaami, ta usaldab teisi inimesi. Meie UGC võrgustik toob teie brändini sisu, mis tundub omana ja toob konversioone.",
+        "examplesTitle": "VIIMASED NÄITED"
+      }
+    },
+    "turundus": {
+      "hero": {
+        "title": "TURUN\nDUS",
+        "subtitle": "Strateegiad, mis muudavad liikluse kassaks ja tähelepanu brändilojaalsuseks."
+      },
+      "features": [
+        {
+          "title": "SOTSIAALMEEDIA REKLAAM",
+          "subtitle": "Facebook Ads, Instagram, TikTok."
+        },
+        {
+          "title": "GOOGLE ADS",
+          "subtitle": "Otsingumootori domineerimine."
+        },
+        {
+          "title": "KASVU-STRATEEGIA",
+          "subtitle": "Kogupildi haldus ja andmepõhised otsused."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "MEIE TEENUSED",
+        "agencyLabel": "ME EI OLE LIHTSALT AGENTUUR. ME OLEME TEIE KASVUPARTNER.",
+        "agencyDesc1": "Kasutame andmeid ja psühholoogiat, et luua kampaaniaid, mis ei tekita lihtsalt tähelepanu, vaid toovad kvalifitseeritud müügivihjeid.",
+        "agencyDesc2": "Iga sent peab töötama.",
+        "cta": "ALUSTA KASVU ↗"
+      }
+    },
+    "sundmused": {
+      "hero": {
+        "title": "SÜNDMUSTE\nKORRALDUS",
+        "subtitle": "Meeldejäävad lansseerimised ja B2B elamused, mis loovad käegakatsutava mõju."
+      },
+      "process": [
+        {
+          "number": "/01",
+          "title": "VISIOON",
+          "description": "Iga detail on läbi mõeldud: valgusest kuni külaliste emotsioonini."
+        },
+        {
+          "number": "/02",
+          "title": "PRODUKTSIOON",
+          "description": "Tipptasemel heli, valgus, ruumikujundus ja sujuv logistika."
+        },
+        {
+          "number": "/03",
+          "title": "KAJASTUS",
+          "description": "Videograafid ja fotograafid, kes püüavad kinni ürituse energia."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "LOOME ELAMUSI.\nMIS JÄÄVAD\nMEELDE.",
+        "lead": "Me ei korralda lihtsalt peatusi. Me loome atmosfääri, mis jääb osalejate mällu aastateks.",
+        "prodLabel": "STRATEEGILINE PRODUKTSIOON.",
+        "prodDesc": "Valgusest kavadeni — iga element on orkestreeritud toetama teie brändi sõnumit ja eesmärke.",
+        "cta": "PLANEERI SÜNDMUS ↗"
+      }
+    },
+    "portfolio": {
+      "hero": {
+        "title": "PORT\nFOOLIO",
+        "subtitle": "Süsteemid, mida oleme edukalt ehitanud ja skaleerinud."
+      },
+      "customSections": {
+        "mainSlogan": "TULEMUSED, MIS\nKÕNELEVAD ISEENDA EEST.",
+        "ctaSlogan": "SOOVID SARNAST TULEMUST?",
+        "ctaLink": "VÕTA ÜHENDUST ↗",
+        "heroVariable1": "MEIE",
+        "heroVariable2": "PORTFOOLIO",
+        "desc": "Valik projekte, kus disain, arendus ja turundus sulanduvad üheks kineetiliseks jõuks."
+      }
+    },
+    "meist": {
+      "hero": {
+        "title": "ME\nIST",
+        "subtitle": "Oleme otsekohesed. Disainerite, inseneride ja strateegide tuumik, kes ehitab premium taset."
+      },
+      "customSections": {
+        "heroVariable1": "BRÄNDI",
+        "heroVariable2": "ARHITEKTID",
+        "mainSlogan": "LOOME SÜSTEEME.\nMITTE LIHTSALT\nREKLAAME.",
+        "bodyPara": "6K sündis soovist pakkuda enamat kui lihtsalt pindmist turundust. Meie lähenemine on strateegiline, andmepõhine ja kineetiline.",
+        "philosophyLabel": "/ MEIE FILOSOOFIA",
+        "philosophyText": "Me usume, et iga bränd on kineetiline energia. Kui see kord liikuma lükata õige strateegiaga, on selle mõju peatamatu.",
+        "philosophyVars": {
+          "q": "Kvaliteet",
+          "s": "Kiirus",
+          "r": "Reaalsed tulemused"
+        },
+        "strategyTitle": "STRATEEGIA",
+        "strategyDesc": "Põhjalik analüüs enne esimestki rida koodi või disaini.",
+        "executionTitle": "TEOSTUS",
+        "executionDesc": "Maailmatasemel visuaalid ja tehnilised lahendused.",
+        "analysisTitle": "ANALÜÜS",
+        "analysisDesc": "Pidev optimeerimine maksimaalse ROI saavutamiseks.",
+        "faqTitle": "KÜSIMUSED MIDA VÕIKSID KÜSIDA",
+        "faqLabel": "/KKK",
+        "teamTitle": "KES ON SELLE TAGA",
+        "teamLabel": "/MEESKOND",
+        "teamDesc1": "Me ei tee lihtsalt turundust — me ehitame süsteeme, mis toovad tulemusi. Ei mingit tühja müra ega oletamist.",
+        "teamDesc2": "Meie fookuses on selgus, tulemused ja struktuur. Igal sõnumil ja reklaamil on reaalne mõte taga.",
+        "teamCta": "ARUTAME SINU PROJEKTI ↗",
+        "thankYouLabelRows": [
+          "OLED",
+          "HUVITATUD",
+          "PROJEKTI",
+          "ALUSTAMISEST?"
+        ],
+        "thankYouTitleCols": [
+          "AITÄH",
+          "MEID",
+          "VAATAMAST!"
+        ],
+        "thankYouTextSide": "OLEN AVATUD UUTELE PROJEKTIDELE NING VALMIS KOOSTÖÖKS!"
+      }
+    },
+    "kontakt": {
+      "hero": {
+        "title": "KONTAKT",
+        "subtitle": "Astu esimene samm. Analüüsime sinu brändi ja loome tegevusplaani."
+      }
+    },
+    "kkk": {
+      "hero": {
+        "title": "KÜSIMUSED\nJA VASTUSED",
+        "subtitle": "Vastused olulistele küsimustele meie koostöö kohta."
+      },
+      "items": [
+        {
+          "question": "Mis on esmane samm koostöö alustamiseks?",
+          "answer": "Kõik algab lühikesest strateegilisesest kõnest, kus analüüsime teie eesmärke ja näitame, kuidas meie disain või sisu aitaks neid saavutada."
+        },
+        {
+          "question": "Kui pikk on keskmise veebiprojekti arendusaeg?",
+          "answer": "Strateegiast lansseerimiseni kulub olenevalt projekti keerukusest tüüpiliselt 4 kuni 8 nädalat. Hoiame klienti kursis iga peamise sammuga."
+        },
+        {
+          "question": "Kas pakute ka igakuist sisuhaldust ja hooldust?",
+          "answer": "Jah, pärast projekti live-i minekut on enamik meie partnereid valinud igakuise kasvu-või hoolduspaketi andmete turvalisuse ja tulemuslikkuse optimeerimiseks."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "KÜSIMUSED\nMIDA\nVÕIKSID KÜSIDA",
+        "sideText": "KÕIK,\nMIDA PEAD\nTEADMA.",
+        "noAnswer": "EI LEIDNUD VASTUST?",
+        "askDirectly": "KÜSI MEILT OTSE ↗"
+      }
+    }
+  },
+  "contact": {
+    "sectionLabel": "/VÕTA ÜHENDUST",
+    "tagline": "ASTU ESIMENE SAMM TÕHUSA TURUNDUSE SUUNAS",
+    "line1": "TERE,",
+    "line2": "MINU NIMI ON",
+    "line3": "MU E-POST ON",
+    "line4": "OTSIN",
+    "directLabel": "EELISTAD KIRJUTADA OTSE?",
+    "email": "hello@6k.ee",
+    "phone": "+372 5555 5555",
+    "ctaButton": "STRATEEGIA KÕNE",
+    "namePlaceholder": "nimi",
+    "emailPlaceholder": "e-post",
+    "servicePlaceholder": "millist teenust otsite?",
+    "services": [
+      "Veebidisain",
+      "Arendus",
+      "Turundus",
+      "Fotograafia",
+      "UGC",
+      "Sündmused"
+    ]
+  },
+  "footer": {
+    "newsletter": "LIITU MEIE UUDISKIRJAGA",
+    "newsletterPlaceholder": "e-post",
+    "links": {
+      "whatWeDo": "MIDA ME TEEME",
+      "howWeWork": "KUIDAS ME TÖÖTAME",
+      "portfolio": "PORTFOOLIO"
+    }
+  }
+}

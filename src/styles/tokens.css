@@ -1,0 +1,19 @@
+@theme {
+  /* Colors */
+  --color-bg: #0A0A0A;
+  --color-surface: #111111;
+  --color-surface-hover: #1A1A1A;
+  --color-text: #FAFAFA;
+  --color-text-muted: #9CA3AF;
+  --color-crimson: #DC2626;
+  --color-crimson-hover: #991B1B;
+  --color-border: #1F2937;
+  
+  --color-light-bg: #F5F5F0;
+  --color-light-surface: #FFFFFF;
+  --color-light-text: #111111;
+
+  /* Typography */
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}

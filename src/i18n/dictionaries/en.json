@@ -1,0 +1,370 @@
+{
+  "navigation": {
+    "webdesign": "Web Design",
+    "appEngineering": "Development",
+    "productPhotography": "Photography",
+    "ugc": "UGC",
+    "marketing": "Marketing",
+    "eventProduction": "Events",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "cta": {
+    "startProject": "START PROJECT",
+    "contactUs": "CONSULTATION",
+    "viewPortfolio": "VIEW WORK"
+  },
+  "home": {
+    "hero": {
+      "title": "BE THE BRAND\nTHEY \nREMEMBER",
+      "lead": "FROM POSITIONING TO ADS — WE CRAFT SYSTEMS THAT GROW YOUR SALES AND IMAGE."
+    },
+    "audience": {
+      "title": "WHO DO WE WORK WITH",
+      "items": [
+        {
+          "name": "SMALL BUSINESS",
+          "desc": "Need more clients fast and cheap — but want to outshine the competition."
+        },
+        {
+          "name": "EXPERT / INFO BUSINESS",
+          "desc": "Want to monetize your expertise — but unsure how to look professional."
+        },
+        {
+          "name": "STARTUP / NEW BRAND",
+          "desc": "Ready to launch smartly on a budget — but can't risk messing it up."
+        }
+      ]
+    },
+    "problems": {
+      "title": "WE SOLVE REAL MARKETING PROBLEMS",
+      "items": [
+        {
+          "problem": "You don't have time to manage marketing, but need clients now.",
+          "solution": "We build a working social media funnel that runs on autopilot."
+        },
+        {
+          "problem": "You can't afford to guess or waste budget on the wrong launch.",
+          "solution": "We do brand strategy that builds trust and converts attention into sales."
+        },
+        {
+          "problem": "You know your value but don't know how to present it.",
+          "solution": "We guide the go-to-market process from positioning to validation."
+        }
+      ]
+    },
+    "cases": {
+      "title": "EACH CASE WAS SOLVED WITH STRATEGY, NOT GUESSWORK",
+      "button": "ALL CASES",
+      "stats": [
+        {
+          "number": "260",
+          "label": "Qualified leads in first month"
+        },
+        {
+          "number": "3x",
+          "label": "Lower cost-per-lead"
+        },
+        {
+          "number": "22%",
+          "label": "Conversion on second round"
+        }
+      ]
+    }
+  },
+  "subpages": {
+    "veebidisain": {
+      "hero": {
+        "title": "WEB\nDESIGN",
+        "subtitle": "Strategic architecture built for conversions. Not just pretty pictures."
+      },
+      "process": [
+        {
+          "number": "/01",
+          "title": "STRATEGY",
+          "description": "We don't design until we understand your core demographic and their buyer journey."
+        },
+        {
+          "number": "/02",
+          "title": "ARCHITECTURE",
+          "description": "Wireframes and UX optimization. Managing visual hierarchy to guide action."
+        },
+        {
+          "number": "/03",
+          "title": "VISUAL",
+          "description": "Premium, bespoke UI design. Kinetic, modern, and brutally direct."
+        }
+      ],
+      "customSections": {
+        "processTitle": "OUR PROCESS IS BUILT FOR RESULTS",
+        "galleryTitle": "/ SELECTED WORK",
+        "ctaSlogan": "READY TO TRANSFORM YOUR IMAGE?",
+        "ctaLink": "START HERE ↗"
+      }
+    },
+    "arendus": {
+      "hero": {
+        "title": "APP\nDEVELOPMENT",
+        "subtitle": "Scalable, blazing-fast, and stable web applications on modern tech stacks."
+      },
+      "features": [
+        {
+          "title": "MOBILE OPTIMIZED",
+          "subtitle": "Mobile-first approach to every pixel."
+        },
+        {
+          "title": "MODERN STACK",
+          "subtitle": "Next.js, React, Tailwind CSS."
+        },
+        {
+          "title": "SEO TECHNICALS",
+          "subtitle": "Optimized for Gen-AI search engines (GEO)."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "MODERN STACK.\nLIMITLESS POWER.",
+        "desc": "We don't just build code. We build systems that work for your business 24/7. Scalability, security and speed are the pillars of our development.",
+        "nextGenTitle": "NEXT-GEN PERFORMANCE",
+        "nextGenDesc": "We use world-class technologies (Next.js, React, Node) to ensure your application's success both today and ten years from now.",
+        "cta": "CONSULTATION ↗"
+      }
+    },
+    "fotograafia": {
+      "hero": {
+        "title": "PHOTO\nGRAPHY",
+        "subtitle": "Visual authority that separates you from the noise. Clean, sharp, cinematic."
+      },
+      "gallery": [
+        {
+          "title": "PORTRAITS",
+          "subtitle": "The faces of your brand."
+        },
+        {
+          "title": "PRODUCTS",
+          "subtitle": "Commercial and aggressive focus."
+        },
+        {
+          "title": "ATMOSPHERE",
+          "subtitle": "Details that establish instant trust."
+        }
+      ],
+      "customSections": {
+        "galleryHeading": "OUR GALLERY",
+        "mainSlogan": "CLEAN.\nSHARP.\nKINETIC.",
+        "desc": "We don't just shoot objects. We capture the emotion and core of the brand that sells without words."
+      }
+    },
+    "ugc": {
+      "hero": {
+        "title": "UGC\nCONTENT",
+        "subtitle": "Authentic social media assets that bring organic reach and lower ad costs."
+      },
+      "process": [
+        {
+          "number": "/01",
+          "title": "CONCEPT",
+          "description": "Scripts developed purely for attention retention (Hook, Body, CTA)."
+        },
+        {
+          "number": "/02",
+          "title": "PRODUCTION",
+          "description": "Filming by vetted creators fitting your exact demographic narrative."
+        },
+        {
+          "number": "/03",
+          "title": "EDITING",
+          "description": "Dynamic, fast, algorithm-optimized cuts (TikTok, Reels, Shorts)."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "AUTHENTIC CONTENT.\nMORE ATTENTION.\nLOWER COSTS.",
+        "processTitle": "HOW OUR UGC WORKS",
+        "agencyLabel": "WE BELIEVE IN ORGANIC\nGROWTH THROUGH\nREAL PEOPLE.",
+        "impactLabel": "/ REAL IMPACT",
+        "impactTitle": "WE CREATE VIDEO,\nTHAT STOPS\nTHE SCROLL.",
+        "impactDesc": "Today's consumer doesn't trust advertising, they trust other people. Our UGC network brings content to your brand that feels native and brings conversions.",
+        "examplesTitle": "LATEST EXAMPLES"
+      }
+    },
+    "turundus": {
+      "hero": {
+        "title": "MARKE\nTING",
+        "subtitle": "Strategies that commute traffic into cash flow and attention into brand loyalty."
+      },
+      "features": [
+        {
+          "title": "PAID SOCIAL",
+          "subtitle": "Facebook Ads, Instagram, TikTok campaigns."
+        },
+        {
+          "title": "GOOGLE ADS",
+          "subtitle": "Absolute search engine dominance."
+        },
+        {
+          "title": "GROWTH",
+          "subtitle": "Full-picture funnel management & data reporting."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "OUR SERVICES",
+        "agencyLabel": "WE ARE NOT JUST AN AGENCY. WE ARE YOUR GROWTH PARTNER.",
+        "agencyDesc1": "We use data and psychology to create campaigns that don't just generate attention, but bring qualified leads.",
+        "agencyDesc2": "Every cent must work.",
+        "cta": "START GROWTH ↗"
+      }
+    },
+    "sundmused": {
+      "hero": {
+        "title": "EVENT\nPRODUCTION",
+        "subtitle": "Memorable launches and B2B experiences that forge tangible impact."
+      },
+      "process": [
+        {
+          "number": "/01",
+          "title": "VISION",
+          "description": "Every detail engineered: from the lighting tone to the guest emotion."
+        },
+        {
+          "number": "/02",
+          "title": "PRODUCTION",
+          "description": "S-Tier sound, stage geometry, and seamless timeline logistics."
+        },
+        {
+          "number": "/03",
+          "title": "COVERAGE",
+          "description": "Dedicated crews capturing the kinetic energy of the room."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "WE CREATE EXPERIENCES.\nTHAT ARE\nMEMORABLE.",
+        "lead": "We don't just organize stops. We create atmospheres that stay in attendees' memories for years.",
+        "prodLabel": "STRATEGIC PRODUCTION.",
+        "prodDesc": "From lighting to programs — every element is orchestrated to support your brand message and goals.",
+        "cta": "PLAN AN EVENT ↗"
+      }
+    },
+    "portfolio": {
+      "hero": {
+        "title": "PORT\nFOLIO",
+        "subtitle": "The systems we've successfully architected and scaled."
+      },
+      "customSections": {
+        "mainSlogan": "RESULTS THAT\nSPEAK FOR THEMSELVES.",
+        "ctaSlogan": "WANT SIMILAR RESULTS?",
+        "ctaLink": "CONTACT US ↗",
+        "heroVariable1": "OUR",
+        "heroVariable2": "PORTFOLIO",
+        "desc": "A selection of projects where design, engineering and marketing coalesce into a kinetic force."
+      }
+    },
+    "meist": {
+      "hero": {
+        "title": "AB\nOUT",
+        "subtitle": "We are direct. A core of designers, engineers, and strategists building premium tiers."
+      },
+      "customSections": {
+        "heroVariable1": "BRAND",
+        "heroVariable2": "ARCHITECTS",
+        "mainSlogan": "WE BUILD SYSTEMS.\nNOT JUST\nADS.",
+        "bodyPara": "6K was born from a desire to offer more than just superficial marketing. Our approach is strategic, data-driven, and kinetic.",
+        "philosophyLabel": "/ OUR PHILOSOPHY",
+        "philosophyText": "We believe that every brand is kinetic energy. Once set in motion with the right strategy, its impact is unstoppable.",
+        "philosophyVars": {
+          "q": "Quality",
+          "s": "Speed",
+          "r": "Real results"
+        },
+        "strategyTitle": "STRATEGY",
+        "strategyDesc": "In-depth analysis before a single line of code or design.",
+        "executionTitle": "EXECUTION",
+        "executionDesc": "World-class visuals and technical solutions.",
+        "analysisTitle": "ANALYSIS",
+        "analysisDesc": "Continuous optimization for maximum ROI.",
+        "faqTitle": "QUESTIONS YOU MIGHT ASK",
+        "faqLabel": "/FAQ",
+        "teamTitle": "WHO'S BEHIND",
+        "teamLabel": "/TEAM",
+        "teamDesc1": "We don't run marketing — we build systems that bring results. No vanity, no chaos, no guessing.",
+        "teamDesc2": "We focus on clarity, outcomes, and structure. Every message, post, or ad you'll see — has real thinking behind it.",
+        "teamCta": "LETS DISCUSS YOUR CASE ↗",
+        "thankYouLabelRows": [
+          "ARE YOU",
+          "INTERESTED IN",
+          "STARTING PROJECT",
+          "WITH ME?"
+        ],
+        "thankYouTitleCols": [
+          "THANK",
+          "YOU",
+          "FOR WATCHING!"
+        ],
+        "thankYouTextSide": "I'M OPEN TO NEW PROJECTS AND READY TO WORK WITH YOU!"
+      }
+    },
+    "kontakt": {
+      "hero": {
+        "title": "CONTACT",
+        "subtitle": "Make the first move. We'll analyze your brand and forge a blueprint."
+      }
+    },
+    "kkk": {
+      "hero": {
+        "title": "QUESTIONS\nANSWERS",
+        "subtitle": "Answers directly addressing our potential collaboration."
+      },
+      "items": [
+        {
+          "question": "What is the very first step?",
+          "answer": "It starts with a tight strategic call where we audit your current position and map out how our engineering/design will scale your operations."
+        },
+        {
+          "question": "How long until deployment?",
+          "answer": "Depending on scale, typically 4 to 8 weeks from signature to staging. We maintain complete transparency throughout."
+        },
+        {
+          "question": "Do you offer post-launch maintenance and ad management?",
+          "answer": "Yes. Most core partners transition into monthly retainers for ongoing conversion rate optimization, data analysis, and server management."
+        }
+      ],
+      "customSections": {
+        "mainSlogan": "QUESTIONS\nYOU MIGHT\nASK",
+        "sideText": "EVERYTHING,\nYOU NEED\nTO KNOW.",
+        "noAnswer": "DIDN'T FIND AN ANSWER?",
+        "askDirectly": "ASK US DIRECTLY ↗"
+      }
+    }
+  },
+  "contact": {
+    "sectionLabel": "/CONTACT US",
+    "tagline": "TAKE THE FIRST STEP TOWARD EFFECTIVE MARKETING",
+    "line1": "HELLO,",
+    "line2": "MY NAME IS",
+    "line3": "HERE IS MY EMAIL",
+    "line4": "I'M LOOKING FOR",
+    "directLabel": "PREFER TO TEXT US DIRECTLY?",
+    "email": "hello@6k.ee",
+    "phone": "+372 5555 5555",
+    "ctaButton": "STRATEGY CALL",
+    "namePlaceholder": "name",
+    "emailPlaceholder": "email",
+    "servicePlaceholder": "what service are you looking for?",
+    "services": [
+      "Web Design",
+      "Development",
+      "Marketing",
+      "Photography",
+      "UGC",
+      "Events"
+    ]
+  },
+  "footer": {
+    "newsletter": "SIGN UP TO OUR NEWSLETTER",
+    "newsletterPlaceholder": "email",
+    "links": {
+      "whatWeDo": "WHAT WE DO",
+      "howWeWork": "HOW WE WORK",
+      "portfolio": "PORTFOLIO"
+    }
+  }
+}
